@@ -1,0 +1,6 @@
+# Preserve the known working PyAV compatibility constraint.
+# Before deployment, freeze the exact versions from the working server.
+faster-whisper==1.2.1
+av==18.0.0
+Flask>=3,<4
+waitress>=3,<4

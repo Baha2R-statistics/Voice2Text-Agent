@@ -1,0 +1,5 @@
+2fa075bacb892402d403e7be49ccb552f0be9d5d7fcac9de89191d9b6a18f3be
+
+curl.exe -H "X-API-Key: 2fa075bacb892402d403e7be49ccb552f0be9d5d7fcac9de89191d9b6a18f3be" http://127.0.0.1:5000/api/health
+
+$env:VOICE_API_KEY = "2fa075bacb892402d403e7be49ccb552f0be9d5d7fcac9de89191d9b6a18f3be"
